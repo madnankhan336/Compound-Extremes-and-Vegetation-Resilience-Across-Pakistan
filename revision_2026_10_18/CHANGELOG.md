@@ -1,3 +1,10 @@
+# Second revision (December 2026)
+
+- Replaced the clean manuscript and Supplementary Material with the second-revision versions.
+- Added `documents/Extended_Supplementary_Material.docx` with the 19 tables and 8 figures moved out of the Supplementary Material.
+- Added `metadata/Supplement_numbering_R2.csv` with previous and current supplementary numbers.
+- No data, code or numerical results were changed.
+
 # Revision 18 October 2026
 
 - Added clean manuscript and supplementary material, revised primary/sensitivity scripts, figures and result summaries.

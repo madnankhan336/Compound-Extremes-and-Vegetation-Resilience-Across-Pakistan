@@ -8,16 +8,16 @@
     "sha256": "ce564a31d62d8b5b6b8fad36ca7ae211158e11101f503955b19348e2a0a8182e"
   },
   "CHANGELOG.md": {
-    "bytes": 817,
-    "sha256": "48ab1b266402d7e948967f3714bd64df6fa1737859bac8cd0724e3667599b016"
+    "bytes": 1223,
+    "sha256": "06590d25586ff6958dc2d8f68b84a320488a21555b84ba95b69e2cb9fadf9f86"
   },
   "CITATION.cff": {
     "bytes": 735,
     "sha256": "c6f14fba18b2f4d10d93b992fb11ab4860ff734e3d549aad4e2a12751d49df2d"
   },
   "README.md": {
-    "bytes": 4673,
-    "sha256": "24a9212d4769d4fabaa90ee7f66058ed6384b448b2eaeb9cab9c01e2b62359c3"
+    "bytes": 5056,
+    "sha256": "8d8dd3d56676ee51b2dee6db14fe06fff1b31305a0a802e36466e412d82476fc"
   },
   "code/08_HD_R1C1_Lag_Recovery_Revised.R": {
     "bytes": 38689,
@@ -40,16 +40,48 @@
     "sha256": "4b995c82f444a760f6d005aaff9c466292f3951d20e551efd29d1194535c41d1"
   },
   "code/README_Elevation_Table_Reproduction.md": {
-    "bytes": 6536,
-    "sha256": "cbb3d23c1847c802800bb081029964edf2ebdfb670b74ce659631772ab7a0338"
+    "bytes": 6602,
+    "sha256": "36a125f69ce8fd232c54f8c5749c4c88f322e789d7f401baaee08c3459121afb"
+  },
+  "code/Reproduction_metadata/Framework_manifest.csv": {
+    "bytes": 1110,
+    "sha256": "cad023125c766deca7ab76a3d1734a5b35b12b8a6d3150bffdf23eb53f764840"
+  },
+  "code/Reproduction_metadata/Input_inventory.csv": {
+    "bytes": 538,
+    "sha256": "7929be8f9c164cd1ff61648cb050df9085ca88c1ef0af74bf8f08bbb9347a8af"
+  },
+  "code/Reproduction_metadata/NA_preservation_check.csv": {
+    "bytes": 82204,
+    "sha256": "823e98c7633eb088f8d72694de1a84de1f4c3977a86887e2812c0ba987b0b53c"
+  },
+  "code/Reproduction_metadata/sessionInfo.txt": {
+    "bytes": 1396,
+    "sha256": "55355b9441924474a89e692636e51f7a43f5dc088d6bc1b5e68a47ed8e11356a"
+  },
+  "code/Reproduction_metadata/settings.R": {
+    "bytes": 612,
+    "sha256": "49adda5299953d094106bf01a728cf05ce8b74b019118fb0c74a85355aec4f80"
+  },
+  "code/upstream/gee_export_monthly_landsat_ndvi_NA.js": {
+    "bytes": 8652,
+    "sha256": "35711edf70d919c0c71613d530befd0c6f8a04962e7063ae1c963b8d942a6541"
+  },
+  "code/upstream/gee_export_monthly_terraclimate.js": {
+    "bytes": 6145,
+    "sha256": "42ffa5a1c19de7af6a37793c804b25f71070fd9ddae3302edcb2ff370566df17"
+  },
+  "documents/Extended_Supplementary_Material.docx": {
+    "bytes": 8409439,
+    "sha256": "170c1145e227527fa7d15c734beff842c52e3a9e705e0703e63f0a7642245d7c"
   },
   "documents/Manuscript_Clean.docx": {
-    "bytes": 1307934,
-    "sha256": "96669e88cad2b197e9c51e801cea6941211aae69039d2206f31b2ffe5380a680"
+    "bytes": 1462327,
+    "sha256": "3015d61c38ab78935096f6f7c3b26ee10fa23cfaac6ef9dc62a6fca1f5c74075"
   },
   "documents/Supplementary_Clean.docx": {
-    "bytes": 8437334,
-    "sha256": "349c0b160c7ee4f4558373b37da64658e4502f246b9c9c57d16dba9a2d59a278"
+    "bytes": 8416360,
+    "sha256": "08e94a4f608dd969b00289eef8c74739d79561f1d1b1d65b56b3466e3e4215ec"
   },
   "figures/Figure_1.png": {
     "bytes": 104065,
@@ -70,10 +102,6 @@
   "figures/Figure_5.png": {
     "bytes": 345444,
     "sha256": "11799f9011ea1275dcec0639b838be564d47187aba0ae8eea07e01d1947f7ce5"
-  },
-  "figures/Figure_captions.txt": {
-    "bytes": 7362,
-    "sha256": "c9963b8736cf72a9081a4faff0a659bd4635b1793b7af4ebe4d4000119baa73f"
   },
   "figures/Figure_S1.png": {
     "bytes": 1252067,
@@ -163,6 +191,10 @@
     "bytes": 345444,
     "sha256": "11799f9011ea1275dcec0639b838be564d47187aba0ae8eea07e01d1947f7ce5"
   },
+  "figures/Figure_captions.txt": {
+    "bytes": 7362,
+    "sha256": "c9963b8736cf72a9081a4faff0a659bd4635b1793b7af4ebe4d4000119baa73f"
+  },
   "metadata/Framework_manifest.csv": {
     "bytes": 1110,
     "sha256": "cad023125c766deca7ab76a3d1734a5b35b12b8a6d3150bffdf23eb53f764840"
@@ -179,6 +211,10 @@
     "bytes": 82204,
     "sha256": "823e98c7633eb088f8d72694de1a84de1f4c3977a86887e2812c0ba987b0b53c"
   },
+  "metadata/Supplement_numbering_R2.csv": {
+    "bytes": 1460,
+    "sha256": "50e7f50cf66cee67cf435b9950af367a3f1545e5c8622fddbc28e50bf9d5bd20"
+  },
   "metadata/sessionInfo.txt": {
     "bytes": 1396,
     "sha256": "55355b9441924474a89e692636e51f7a43f5dc088d6bc1b5e68a47ed8e11356a"
@@ -186,234 +222,6 @@
   "metadata/settings.R": {
     "bytes": 612,
     "sha256": "49adda5299953d094106bf01a728cf05ce8b74b019118fb0c74a85355aec4f80"
-  },
-  "tables/Actual_event_contributing_cells_by_elevation.csv": {
-    "bytes": 3893,
-    "sha256": "9375c77ddfbc9b2b7c4ef1b27d41544b6b26660bc410d32c4fd9d5c787433b3b"
-  },
-  "tables/DIAGNOSTIC_TABLE_GUIDE.md": {
-    "bytes": 2887,
-    "sha256": "b625655be428120bbd68beb716d8247840f263a3c94f0a12770e1f16fd125a40"
-  },
-  "tables/Exposure_trend_comparison.csv": {
-    "bytes": 7951,
-    "sha256": "de770785cc54e78d0938889a95eab7a80ee40b9d8cfa61406d16859fb9eca349"
-  },
-  "tables/High_elevation_first_followup_gap_cause.csv": {
-    "bytes": 108,
-    "sha256": "ac7a785dad79222b96377fae1f9f2d43e9c8ed59d86e8f65df50748a2269df6d"
-  },
-  "tables/Historical_contrast_by_elevation.csv": {
-    "bytes": 751,
-    "sha256": "a5cc197dd89c7fdb46bed0d816c978a8f88ff422fee67703b7fe0654f66aac50"
-  },
-  "tables/Historical_RF_antecedent_holdout.csv": {
-    "bytes": 775,
-    "sha256": "463c3ef651ed0eee200dddcdcb60aa23d4dc0549a120093fb63d9681ee67fb37"
-  },
-  "tables/Input_inventory.csv": {
-    "bytes": 538,
-    "sha256": "7929be8f9c164cd1ff61648cb050df9085ca88c1ef0af74bf8f08bbb9347a8af"
-  },
-  "tables/July_NA_cleaned.csv": {
-    "bytes": 2700,
-    "sha256": "ff3aec22b39737c8dfe1b355f9943341172b452049397a262476beae19d74c92"
-  },
-  "tables/Landcover_stratification.csv": {
-    "bytes": 819,
-    "sha256": "7787f33b3f17bc3f4c0565d7c13b471468cabc945ea1a072c412c77bd4231082"
-  },
-  "tables/Month_specific_retention_by_elevation.csv": {
-    "bytes": 212,
-    "sha256": "1f24e789369a0bcf3072afcc4d284be3e3dacd9c1c43c36c7265ac718fd0e14f"
-  },
-  "tables/National_framework_comparison.csv": {
-    "bytes": 1587,
-    "sha256": "555806c6eb5706e244c62ea08e7c93c4ec7f0d471c453f148bc0e6b73a775173"
-  },
-  "tables/NA_preservation_check.csv": {
-    "bytes": 82204,
-    "sha256": "823e98c7633eb088f8d72694de1a84de1f4c3977a86887e2812c0ba987b0b53c"
-  },
-  "tables/Observation_density.csv": {
-    "bytes": 321,
-    "sha256": "98ab2a8568e6011291fed583367fa83a5ebb45d935e12da55fdd2e708f2a7cff"
-  },
-  "tables/P75_P50_2018_monthly_diagnostics.csv": {
-    "bytes": 955,
-    "sha256": "387a732477440def8e854338b9a16825f2b3f048dea917e23fe100645965f8fb"
-  },
-  "tables/P75_P50_selected_year_paired_diagnostics.csv": {
-    "bytes": 1449,
-    "sha256": "6ff8da5878de885ffa8c8e393ffcda49f06a4c31598dd94daae98084b9f2a74a"
-  },
-  "tables/Raw_monthly_input_audit.csv": {
-    "bytes": 119849,
-    "sha256": "c35ca68fffcb79e6951fe43f80183a422c4ba3c59e23d31ff3465ee954660cb9"
-  },
-  "tables/Recovery_clocks.csv": {
-    "bytes": 280,
-    "sha256": "ccad9647fd67d57c224774234d39fa029993d9f3323f827bca29cbacd2e8b22c"
-  },
-  "tables/Resistance_sensitivities.csv": {
-    "bytes": 236,
-    "sha256": "7674b7a8a6970503e11dc48f4447c427b853de8cd38d5eb8f123d9bc4cec8912"
-  },
-  "tables/Same_suppressed_cohort_recovery_comparison.csv": {
-    "bytes": 22379,
-    "sha256": "5dd88145508faaf69517aa281b420b1bb66f5ad708fd56eea3b5b51546ee82b6"
-  },
-  "tables/Sensor_agreement_summary.csv": {
-    "bytes": 1191,
-    "sha256": "4f9da8da4059800d1389ced41d7e194fd228837a65d20eecc43e663bbeed69da"
-  },
-  "tables/Sensor_offsets.csv": {
-    "bytes": 744,
-    "sha256": "b4cc94c74438f3d6a59d30685a960c343892e277321be6c506d8d70df39e01d6"
-  },
-  "tables/Table_S39_P75_P50_selected_year_summary.csv": {
-    "bytes": 415,
-    "sha256": "79a628930f54d771e6d7f85f116c5e10defb578056c017847144ebdfadcc3f69"
-  },
-  "tables/Table_S40_Climate_baseline_trends.csv": {
-    "bytes": 1156,
-    "sha256": "6c3d70a2836f00c3ace4e172f210a44eeeee6286ab546059abc62f388ffc7735"
-  },
-  "tables/Table_S41_Nonobserved_recovery_by_elevation.csv": {
-    "bytes": 1957,
-    "sha256": "51d21751611002070c45c90eb3a5ae3bee7a01df7f39d49ee993abd9887ffba1"
-  },
-  "tables/Weighted_arithmetic_check.csv": {
-    "bytes": 805,
-    "sha256": "90537aab9bbbf2996276c285c8417c1f0e5f6491cd3c21c943a6cce93ebe1bcc"
-  },
-  "code/Reproduction_metadata/Framework_manifest.csv": {
-    "bytes": 1110,
-    "sha256": "cad023125c766deca7ab76a3d1734a5b35b12b8a6d3150bffdf23eb53f764840"
-  },
-  "code/Reproduction_metadata/Input_inventory.csv": {
-    "bytes": 538,
-    "sha256": "7929be8f9c164cd1ff61648cb050df9085ca88c1ef0af74bf8f08bbb9347a8af"
-  },
-  "code/Reproduction_metadata/NA_preservation_check.csv": {
-    "bytes": 82204,
-    "sha256": "823e98c7633eb088f8d72694de1a84de1f4c3977a86887e2812c0ba987b0b53c"
-  },
-  "code/Reproduction_metadata/sessionInfo.txt": {
-    "bytes": 1396,
-    "sha256": "55355b9441924474a89e692636e51f7a43f5dc088d6bc1b5e68a47ed8e11356a"
-  },
-  "code/Reproduction_metadata/settings.R": {
-    "bytes": 612,
-    "sha256": "49adda5299953d094106bf01a728cf05ce8b74b019118fb0c74a85355aec4f80"
-  },
-  "code/upstream/gee_export_monthly_landsat_ndvi_NA.js": {
-    "bytes": 8652,
-    "sha256": "35711edf70d919c0c71613d530befd0c6f8a04962e7063ae1c963b8d942a6541"
-  },
-  "code/upstream/gee_export_monthly_terraclimate.js": {
-    "bytes": 6145,
-    "sha256": "42ffa5a1c19de7af6a37793c804b25f71070fd9ddae3302edcb2ff370566df17"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/logs/COMPLETE.txt": {
-    "bytes": 85,
-    "sha256": "726369cfb9c0c7cb53fe49533c8eb5ae625b3910272e8fda94b7171be5408976"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/logs/console_log.txt": {
-    "bytes": 20350,
-    "sha256": "5c5215f146e7ff9528c6a79917911d68e1309eddf59ce77d5aef01d999178378"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/logs/sessionInfo.txt": {
-    "bytes": 1396,
-    "sha256": "55355b9441924474a89e692636e51f7a43f5dc088d6bc1b5e68a47ed8e11356a"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/logs/settings.R": {
-    "bytes": 612,
-    "sha256": "49adda5299953d094106bf01a728cf05ce8b74b019118fb0c74a85355aec4f80"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/logs/warnings_at_completion.txt": {
-    "bytes": 14,
-    "sha256": "aa8f47ff14617f2ba382e8ff880b53074ffa256bef9251ecb6bf4f4590c53aa4"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/All_frameworks_recovery_censoring.csv": {
-    "bytes": 181421,
-    "sha256": "b377ec7c42c4402d222695d0a3f8efeda52d01f1496bec5058e59564e9d903c7"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/All_frameworks_recovery_curves.csv": {
-    "bytes": 1485838,
-    "sha256": "6cc33823c78cfce3a17fc76833dd552bbe34c848425bd170a84b141dcc561c8b"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/All_frameworks_suppression.csv": {
-    "bytes": 62458,
-    "sha256": "3116dccf3d7c521feb77a6b93628e450f239badafa2d797e02db85b9be8f5e62"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Annual_climate_exposure_by_reference.csv": {
-    "bytes": 104311,
-    "sha256": "5d751f3ed84faadcea286f94646c9debea6d074266441bcce8fb86dfbdab1580"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Baseline_eligibility_by_cell.csv": {
-    "bytes": 1805449,
-    "sha256": "855130b273bd6af17323f2828b3e3845c7383f6d30211b64e6ced9c1cbe9ab39"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Climate_flag_agreement_with_primary.csv": {
-    "bytes": 140,
-    "sha256": "9cda3803be1ef4b3f2276380db77db8cffbae58b8980d1106dd622abb13edf6e"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Common_domain_inventory.csv": {
-    "bytes": 305,
-    "sha256": "47e6ae262d3e7c107fb41cd102e4cf4c4ac870f5a5118978f129100fef7f3e01"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Exposure_trend_comparison.csv": {
-    "bytes": 7951,
-    "sha256": "de770785cc54e78d0938889a95eab7a80ee40b9d8cfa61406d16859fb9eca349"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Framework_manifest.csv": {
-    "bytes": 1110,
-    "sha256": "cad023125c766deca7ab76a3d1734a5b35b12b8a6d3150bffdf23eb53f764840"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Framework_output_paths.csv": {
-    "bytes": 1719,
-    "sha256": "0a050c9a094754f5744f7d9e60c6782c0c0da1fb6528d36912322eb0b0f6869a"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Input_inventory.csv": {
-    "bytes": 538,
-    "sha256": "7929be8f9c164cd1ff61648cb050df9085ca88c1ef0af74bf8f08bbb9347a8af"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Month_specific_retention_by_elevation.csv": {
-    "bytes": 212,
-    "sha256": "1f24e789369a0bcf3072afcc4d284be3e3dacd9c1c43c36c7265ac718fd0e14f"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/NA_preservation_check.csv": {
-    "bytes": 82204,
-    "sha256": "823e98c7633eb088f8d72694de1a84de1f4c3977a86887e2812c0ba987b0b53c"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Observed_NDVI_with_unestimable_reference.csv": {
-    "bytes": 88305,
-    "sha256": "487cfc67bc07e67dcab5527db586239896858532b8a8e763be24f8298bcf715c"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Raw_monthly_input_audit.csv": {
-    "bytes": 119849,
-    "sha256": "c35ca68fffcb79e6951fe43f80183a422c4ba3c59e23d31ff3465ee954660cb9"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Recovery_differences_from_primary.csv": {
-    "bytes": 269629,
-    "sha256": "55279574874e224c7efe4d2d2f8056d00bf4a7b8bb54a0f2ce9a20283408e208"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Same_event_NDVI_suppression_comparison.csv": {
-    "bytes": 13234,
-    "sha256": "626f6c0a90766fa01ec7bd53e893bdc9c69bee3d5fae9cb4b7754df988844643"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Same_suppressed_cohort_recovery_comparison.csv": {
-    "bytes": 22379,
-    "sha256": "5dd88145508faaf69517aa281b420b1bb66f5ad708fd56eea3b5b51546ee82b6"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Suppression_differences_from_primary.csv": {
-    "bytes": 50112,
-    "sha256": "da97742a6b87656cd4d4d0011b913494fc0f06e5c671a598419c6de121e37159"
-  },
-  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Threshold_ties_and_zero_rainfall_audit.csv": {
-    "bytes": 1250,
-    "sha256": "28913e536ee451c678e18ba4a5131a2932222e6da264d2c2ae3a8dbd324615d9"
   },
   "run_outputs/09_R1C2_Primary_and_Sensitivity/frameworks/PRIMARY_H14_ORIGINAL/Event_Response_20261014_222130/logs/console_log.txt": {
     "bytes": 1732,
@@ -815,6 +623,166 @@
     "bytes": 3814,
     "sha256": "aa5ae6330ba670cebda739c77e1c8ed09a2503896c60ebca5e9dc9a4e6547f32"
   },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/logs/COMPLETE.txt": {
+    "bytes": 85,
+    "sha256": "726369cfb9c0c7cb53fe49533c8eb5ae625b3910272e8fda94b7171be5408976"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/logs/console_log.txt": {
+    "bytes": 20350,
+    "sha256": "5c5215f146e7ff9528c6a79917911d68e1309eddf59ce77d5aef01d999178378"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/logs/sessionInfo.txt": {
+    "bytes": 1396,
+    "sha256": "55355b9441924474a89e692636e51f7a43f5dc088d6bc1b5e68a47ed8e11356a"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/logs/settings.R": {
+    "bytes": 612,
+    "sha256": "49adda5299953d094106bf01a728cf05ce8b74b019118fb0c74a85355aec4f80"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/logs/warnings_at_completion.txt": {
+    "bytes": 14,
+    "sha256": "aa8f47ff14617f2ba382e8ff880b53074ffa256bef9251ecb6bf4f4590c53aa4"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/All_frameworks_recovery_censoring.csv": {
+    "bytes": 181421,
+    "sha256": "b377ec7c42c4402d222695d0a3f8efeda52d01f1496bec5058e59564e9d903c7"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/All_frameworks_recovery_curves.csv": {
+    "bytes": 1485838,
+    "sha256": "6cc33823c78cfce3a17fc76833dd552bbe34c848425bd170a84b141dcc561c8b"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/All_frameworks_suppression.csv": {
+    "bytes": 62458,
+    "sha256": "3116dccf3d7c521feb77a6b93628e450f239badafa2d797e02db85b9be8f5e62"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Annual_climate_exposure_by_reference.csv": {
+    "bytes": 104311,
+    "sha256": "5d751f3ed84faadcea286f94646c9debea6d074266441bcce8fb86dfbdab1580"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Baseline_eligibility_by_cell.csv": {
+    "bytes": 1805449,
+    "sha256": "855130b273bd6af17323f2828b3e3845c7383f6d30211b64e6ced9c1cbe9ab39"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Climate_flag_agreement_with_primary.csv": {
+    "bytes": 140,
+    "sha256": "9cda3803be1ef4b3f2276380db77db8cffbae58b8980d1106dd622abb13edf6e"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Common_domain_inventory.csv": {
+    "bytes": 305,
+    "sha256": "47e6ae262d3e7c107fb41cd102e4cf4c4ac870f5a5118978f129100fef7f3e01"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Exposure_trend_comparison.csv": {
+    "bytes": 7951,
+    "sha256": "de770785cc54e78d0938889a95eab7a80ee40b9d8cfa61406d16859fb9eca349"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Framework_manifest.csv": {
+    "bytes": 1110,
+    "sha256": "cad023125c766deca7ab76a3d1734a5b35b12b8a6d3150bffdf23eb53f764840"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Framework_output_paths.csv": {
+    "bytes": 1719,
+    "sha256": "0a050c9a094754f5744f7d9e60c6782c0c0da1fb6528d36912322eb0b0f6869a"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Input_inventory.csv": {
+    "bytes": 538,
+    "sha256": "7929be8f9c164cd1ff61648cb050df9085ca88c1ef0af74bf8f08bbb9347a8af"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Month_specific_retention_by_elevation.csv": {
+    "bytes": 212,
+    "sha256": "1f24e789369a0bcf3072afcc4d284be3e3dacd9c1c43c36c7265ac718fd0e14f"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/NA_preservation_check.csv": {
+    "bytes": 82204,
+    "sha256": "823e98c7633eb088f8d72694de1a84de1f4c3977a86887e2812c0ba987b0b53c"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Observed_NDVI_with_unestimable_reference.csv": {
+    "bytes": 88305,
+    "sha256": "487cfc67bc07e67dcab5527db586239896858532b8a8e763be24f8298bcf715c"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Raw_monthly_input_audit.csv": {
+    "bytes": 119849,
+    "sha256": "c35ca68fffcb79e6951fe43f80183a422c4ba3c59e23d31ff3465ee954660cb9"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Recovery_differences_from_primary.csv": {
+    "bytes": 269629,
+    "sha256": "55279574874e224c7efe4d2d2f8056d00bf4a7b8bb54a0f2ce9a20283408e208"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Same_event_NDVI_suppression_comparison.csv": {
+    "bytes": 13234,
+    "sha256": "626f6c0a90766fa01ec7bd53e893bdc9c69bee3d5fae9cb4b7754df988844643"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Same_suppressed_cohort_recovery_comparison.csv": {
+    "bytes": 22379,
+    "sha256": "5dd88145508faaf69517aa281b420b1bb66f5ad708fd56eea3b5b51546ee82b6"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Suppression_differences_from_primary.csv": {
+    "bytes": 50112,
+    "sha256": "da97742a6b87656cd4d4d0011b913494fc0f06e5c671a598419c6de121e37159"
+  },
+  "run_outputs/09_R1C2_Primary_and_Sensitivity/tables/Threshold_ties_and_zero_rainfall_audit.csv": {
+    "bytes": 1250,
+    "sha256": "28913e536ee451c678e18ba4a5131a2932222e6da264d2c2ae3a8dbd324615d9"
+  },
+  "tables/Actual_event_contributing_cells_by_elevation.csv": {
+    "bytes": 3893,
+    "sha256": "9375c77ddfbc9b2b7c4ef1b27d41544b6b26660bc410d32c4fd9d5c787433b3b"
+  },
+  "tables/DIAGNOSTIC_TABLE_GUIDE.md": {
+    "bytes": 2887,
+    "sha256": "b625655be428120bbd68beb716d8247840f263a3c94f0a12770e1f16fd125a40"
+  },
+  "tables/Exposure_trend_comparison.csv": {
+    "bytes": 7951,
+    "sha256": "de770785cc54e78d0938889a95eab7a80ee40b9d8cfa61406d16859fb9eca349"
+  },
+  "tables/High_elevation_first_followup_gap_cause.csv": {
+    "bytes": 108,
+    "sha256": "ac7a785dad79222b96377fae1f9f2d43e9c8ed59d86e8f65df50748a2269df6d"
+  },
+  "tables/Historical_RF_antecedent_holdout.csv": {
+    "bytes": 775,
+    "sha256": "463c3ef651ed0eee200dddcdcb60aa23d4dc0549a120093fb63d9681ee67fb37"
+  },
+  "tables/Historical_contrast_by_elevation.csv": {
+    "bytes": 751,
+    "sha256": "a5cc197dd89c7fdb46bed0d816c978a8f88ff422fee67703b7fe0654f66aac50"
+  },
+  "tables/Input_inventory.csv": {
+    "bytes": 538,
+    "sha256": "7929be8f9c164cd1ff61648cb050df9085ca88c1ef0af74bf8f08bbb9347a8af"
+  },
+  "tables/July_NA_cleaned.csv": {
+    "bytes": 2700,
+    "sha256": "ff3aec22b39737c8dfe1b355f9943341172b452049397a262476beae19d74c92"
+  },
+  "tables/Landcover_stratification.csv": {
+    "bytes": 819,
+    "sha256": "7787f33b3f17bc3f4c0565d7c13b471468cabc945ea1a072c412c77bd4231082"
+  },
+  "tables/Month_specific_retention_by_elevation.csv": {
+    "bytes": 212,
+    "sha256": "1f24e789369a0bcf3072afcc4d284be3e3dacd9c1c43c36c7265ac718fd0e14f"
+  },
+  "tables/NA_preservation_check.csv": {
+    "bytes": 82204,
+    "sha256": "823e98c7633eb088f8d72694de1a84de1f4c3977a86887e2812c0ba987b0b53c"
+  },
+  "tables/National_framework_comparison.csv": {
+    "bytes": 1587,
+    "sha256": "555806c6eb5706e244c62ea08e7c93c4ec7f0d471c453f148bc0e6b73a775173"
+  },
+  "tables/Observation_density.csv": {
+    "bytes": 321,
+    "sha256": "98ab2a8568e6011291fed583367fa83a5ebb45d935e12da55fdd2e708f2a7cff"
+  },
+  "tables/P75_P50_2018_monthly_diagnostics.csv": {
+    "bytes": 955,
+    "sha256": "387a732477440def8e854338b9a16825f2b3f048dea917e23fe100645965f8fb"
+  },
+  "tables/P75_P50_selected_year_paired_diagnostics.csv": {
+    "bytes": 1449,
+    "sha256": "6ff8da5878de885ffa8c8e393ffcda49f06a4c31598dd94daae98084b9f2a74a"
+  },
   "tables/Primary_reproduction_source_tables/Annual_climate_exposure_by_reference.csv": {
     "bytes": 104311,
     "sha256": "5d751f3ed84faadcea286f94646c9debea6d074266441bcce8fb86dfbdab1580"
@@ -834,5 +802,45 @@
   "tables/Primary_reproduction_source_tables/Suppression_lag_comparison_by_elevation.csv": {
     "bytes": 3828,
     "sha256": "581a94e8b19f8e7f052e91d8e973c009f7cb41cbae18410fe0b93f506e00cf4d"
+  },
+  "tables/Raw_monthly_input_audit.csv": {
+    "bytes": 119849,
+    "sha256": "c35ca68fffcb79e6951fe43f80183a422c4ba3c59e23d31ff3465ee954660cb9"
+  },
+  "tables/Recovery_clocks.csv": {
+    "bytes": 280,
+    "sha256": "ccad9647fd67d57c224774234d39fa029993d9f3323f827bca29cbacd2e8b22c"
+  },
+  "tables/Resistance_sensitivities.csv": {
+    "bytes": 236,
+    "sha256": "7674b7a8a6970503e11dc48f4447c427b853de8cd38d5eb8f123d9bc4cec8912"
+  },
+  "tables/Same_suppressed_cohort_recovery_comparison.csv": {
+    "bytes": 22379,
+    "sha256": "5dd88145508faaf69517aa281b420b1bb66f5ad708fd56eea3b5b51546ee82b6"
+  },
+  "tables/Sensor_agreement_summary.csv": {
+    "bytes": 1191,
+    "sha256": "4f9da8da4059800d1389ced41d7e194fd228837a65d20eecc43e663bbeed69da"
+  },
+  "tables/Sensor_offsets.csv": {
+    "bytes": 744,
+    "sha256": "b4cc94c74438f3d6a59d30685a960c343892e277321be6c506d8d70df39e01d6"
+  },
+  "tables/Table_S39_P75_P50_selected_year_summary.csv": {
+    "bytes": 415,
+    "sha256": "79a628930f54d771e6d7f85f116c5e10defb578056c017847144ebdfadcc3f69"
+  },
+  "tables/Table_S40_Climate_baseline_trends.csv": {
+    "bytes": 1156,
+    "sha256": "6c3d70a2836f00c3ace4e172f210a44eeeee6286ab546059abc62f388ffc7735"
+  },
+  "tables/Table_S41_Nonobserved_recovery_by_elevation.csv": {
+    "bytes": 1957,
+    "sha256": "51d21751611002070c45c90eb3a5ae3bee7a01df7f39d49ee993abd9887ffba1"
+  },
+  "tables/Weighted_arithmetic_check.csv": {
+    "bytes": 805,
+    "sha256": "90537aab9bbbf2996276c285c8417c1f0e5f6491cd3c21c943a6cce93ebe1bcc"
   }
 }

@@ -6,7 +6,7 @@ This folder contains the 18 October 2026 revision. The repository's original fil
 
 ## Contents
 
-- `documents/`: clean manuscript and supplementary material, without reviewer colours.
+- `documents/`: clean manuscript and supplementary material, without reviewer colours. `documents/Extended_Supplementary_Material.docx` holds the items moved out of the Supplementary Material in the second revision.
 - `code/`: revised R analyses, targeted GEE diagnostics, upstream export scripts and execution guide.
 - `tables/`: manuscript source summaries and additional diagnostic tables.
 - `figures/`: final main and supplementary figures and captions.
@@ -28,7 +28,9 @@ The author confirms Landsat imagery. The original repository script at `../scrip
 
 The coauthors' sensor, land-cover, seasonal and six-year P75-P50 values are retained as supplied supporting summaries. Different samples, anomaly references, clocks and weights are not pooled with the primary event cohort. `tables/DIAGNOSTIC_TABLE_GUIDE.md` explains the available definitions. Full underlying per-observation calculation exports for these additional tables are not included. Raw P75-P50 differences alone do not measure bias in standardized suppression or censored recovery; yearly ranges are not confidence intervals. No new validation result is inferred from the supplied summaries.
 
-## Reproduce Tables S40 and S41 from existing outputs
+## Reproduce Tables S21 and S22 from existing outputs
+
+In the second revision the Supplementary Material was renumbered: Tables S40 and S41 became Tables S21 and S22, and `metadata/Supplement_numbering_R2.csv` lists every previous and current number. Script and output file names keep the earlier numbers.
 
 With Python and pandas installed, run from this folder:
 
